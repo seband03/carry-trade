@@ -1,9 +1,9 @@
 {
-  "uva_hoy": 2239.02,
-  "uva_fecha": "2026-12-11",
-  "oficial_compra": 1600,
-  "oficial_venta": 1650,
-  "oficial_fecha": "2026-12-09",
+  "uva_hoy": 2240.65,
+  "uva_fecha": "2026-12-12",
+  "oficial_compra": 1605,
+  "oficial_venta": 1655,
+  "oficial_fecha": "2026-12-11",
   "rem": {
     "mar_26": 3.4,
     "abr_26": 3.1,
@@ -11,5 +11,5 @@
     "jun_26": 1.9,
     "jul_26": 1.8
   },
-  "updated_at": "2026-12-11T05:39:18.299980Z"
+  "updated_at": "2026-12-12T05:37:55.907575Z"
 }
